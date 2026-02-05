@@ -1,0 +1,21 @@
+.container{
+    background-color: #181818;
+    display: grid;
+    /* tre colonne da 100px */
+/*   
+ */    
+ /* ognuna occupa una frazione */
+/*  grid-template-columns: 1fr 1fr 1fr; */
+/* colonne per 3 da una frazione
+ grid-template-columns: repeat(3,1fr); */
+ grid-template-columns:    repeat(auto-fill,minmax(100px,1fr))  /* repeat(3,minmax(200px,auto)) */; /*il massio si regola in automatico*/
+/*  grid-template-rows:  *//* 200px 100px 500px */ /* auto *//*da leggere in verticale*/
+grid-auto-rows: 200px;
+ gap: 10px;/*spaziatura*/
+}
+
+.box{
+    background-color: red;
+    padding: 10px;
+    margin: 5px;
+}
